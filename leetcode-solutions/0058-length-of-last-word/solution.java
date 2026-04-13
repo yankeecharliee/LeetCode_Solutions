@@ -3,12 +3,12 @@ class Solution {
         int i = s.length() - 1;
         int length = 0;
 
-        // Step 1: Skip trailing spaces
+        
         while (i >= 0 && s.charAt(i) == ' ') {
             i--;
         }
 
-        // Step 2: Count characters of the last word
+        
         while (i >= 0 && s.charAt(i) != ' ') {
             length++;
             i--;
