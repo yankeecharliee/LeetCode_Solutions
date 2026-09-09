@@ -3,10 +3,10 @@ class Solution {
         if(s.length()!=t.length()){
             return false;
         }
-        int arr[]=new int[26];
+        int arr[]=new int[256];
         for(int i=0;i<s.length();i++){
-            arr[s.charAt(i)-'a']++;
-            arr[t.charAt(i)-'a']--;
+            arr[s.charAt(i)]++;
+            arr[t.charAt(i)]--;
         }
         for(int c:arr){
             if(c!=0){
