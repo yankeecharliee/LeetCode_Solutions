@@ -6,11 +6,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0051-n-queens) |
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0051-n-queens) |
 | [0131-palindrome-partitioning](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0131-palindrome-partitioning) |
@@ -25,5 +27,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0051-n-queens) |
+## Hash Table
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
+## Matrix
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
