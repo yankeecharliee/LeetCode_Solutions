@@ -7,10 +7,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0039-combination-sum) |
+| [0051-n-queens](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0051-n-queens) |
 ## Backtracking
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0039-combination-sum) |
+| [0051-n-queens](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0051-n-queens) |
 | [0131-palindrome-partitioning](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0131-palindrome-partitioning) |
 ## String
 |  |
@@ -20,4 +22,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0131-palindrome-partitioning](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0131-palindrome-partitioning) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
