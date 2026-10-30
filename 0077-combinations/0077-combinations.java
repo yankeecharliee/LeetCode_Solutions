@@ -8,6 +8,7 @@ class Solution {
     public static void Print(int n, int k, List<Integer> ll, List<List<Integer>> lll,int idx){
         if(ll.size()==k){
             lll.add(new ArrayList<>(ll));
+            return;
         }
        for(int i=idx;i<=n;i++){
         ll.add(i);
