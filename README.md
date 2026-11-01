@@ -21,11 +21,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0131-palindrome-partitioning) |
+| [1079-letter-tile-possibilities](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1079-letter-tile-possibilities) |
 ## String
 |  |
 | ------- |
 | [0079-word-search](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0131-palindrome-partitioning) |
+| [1079-letter-tile-possibilities](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1079-letter-tile-possibilities) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
+| [1079-letter-tile-possibilities](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1079-letter-tile-possibilities) |
 ## Matrix
 |  |
 | ------- |
@@ -56,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0079-word-search) |
+## Counting
+|  |
+| ------- |
+| [1079-letter-tile-possibilities](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1079-letter-tile-possibilities) |
 <!---LeetCode Topics End-->
