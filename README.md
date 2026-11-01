@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0079-word-search) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 ## Backtracking
 |  |
 | ------- |
@@ -63,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1079-letter-tile-possibilities](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1079-letter-tile-possibilities) |
+## Math
+|  |
+| ------- |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 <!---LeetCode Topics End-->
