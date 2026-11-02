@@ -74,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+## Enumeration
+|  |
+| ------- |
+| [1291-sequential-digits](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1291-sequential-digits) |
 <!---LeetCode Topics End-->
