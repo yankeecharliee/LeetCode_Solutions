@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1929-concatenation-of-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1929-concatenation-of-array) |
+| [2747-count-zero-request-servers](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/2747-count-zero-request-servers) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Backtracking
 |  |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
 | [1079-letter-tile-possibilities](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1079-letter-tile-possibilities) |
+| [2747-count-zero-request-servers](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/2747-count-zero-request-servers) |
 ## Matrix
 |  |
 | ------- |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2747-count-zero-request-servers](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/2747-count-zero-request-servers) |
 ## Enumeration
 |  |
 | ------- |
@@ -97,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1929-concatenation-of-array) |
+## Sliding Window
+|  |
+| ------- |
+| [2747-count-zero-request-servers](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/2747-count-zero-request-servers) |
 <!---LeetCode Topics End-->
