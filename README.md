@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0079-word-search) |
+| [0088-merge-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2747-count-zero-request-servers](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/2747-count-zero-request-servers) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0647-palindromic-substrings](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Search
