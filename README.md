@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0496-next-greater-element-i](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0912-sort-an-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
+| [0496-next-greater-element-i](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [1079-letter-tile-possibilities](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1079-letter-tile-possibilities) |
 | [2747-count-zero-request-servers](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/2747-count-zero-request-servers) |
 ## Matrix
@@ -139,4 +141,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0912-sort-an-array) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
