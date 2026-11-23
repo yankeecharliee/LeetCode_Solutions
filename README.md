@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0088-merge-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0647-palindromic-substrings](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0876-middle-of-the-linked-list) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0206-reverse-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
