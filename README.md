@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0647-palindromic-substrings](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
+| [0876-middle-of-the-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Search
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
