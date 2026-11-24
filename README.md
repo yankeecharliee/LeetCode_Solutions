@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0496-next-greater-element-i](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [1079-letter-tile-possibilities](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1079-letter-tile-possibilities) |
 | [2747-count-zero-request-servers](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/2747-count-zero-request-servers) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0088-merge-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0647-palindromic-substrings](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0876-middle-of-the-linked-list) |
