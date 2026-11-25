@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
 | [0912-sort-an-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0912-sort-an-array) |
+| [0942-di-string-match](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0942-di-string-match) |
 | [0977-squares-of-a-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0131-palindrome-partitioning) |
 | [0647-palindromic-substrings](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
+| [0942-di-string-match](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0942-di-string-match) |
 | [1079-letter-tile-possibilities](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1079-letter-tile-possibilities) |
 ## Dynamic Programming
 |  |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0647-palindromic-substrings](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0647-palindromic-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0876-middle-of-the-linked-list) |
+| [0942-di-string-match](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0942-di-string-match) |
 | [0977-squares-of-a-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -190,4 +193,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0141-linked-list-cycle) |
+## Greedy
+|  |
+| ------- |
+| [0942-di-string-match](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0942-di-string-match) |
 <!---LeetCode Topics End-->
