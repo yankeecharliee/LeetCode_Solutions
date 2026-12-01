@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0912-sort-an-array) |
 | [0942-di-string-match](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0942-di-string-match) |
 | [0977-squares-of-a-sorted-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1929-concatenation-of-array](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1929-concatenation-of-array) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Simulation
 |  |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [2747-count-zero-request-servers](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/2747-count-zero-request-servers) |
 ## Divide and Conquer
 |  |
@@ -202,4 +205,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0942-di-string-match](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/0942-di-string-match) |
+## Prefix Sum
+|  |
+| ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/yashasvichaudhary1103-ux/LeetCode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
